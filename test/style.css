@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.text center{
+    text-align: right !important;
+}
+.container-fluid{
+  background-color: burlywood;
+
+
+
+}
+.picture{
+    width: 100% !important;
+   height: 50px !important;
+    object-fit: cover !important;
+    
+}
+.d-flex{
+    padding: 50px !important;
+}
+.display-1{
+   font-weight: 700 !important;
+   font-family:'Times New Roman', Times, serif !important;
+
+}
+
+
+
+.content .btn btn-primary btn-lg{
+    background-color: rgb(182, 182, 182)!important;
+    
+   
+}
